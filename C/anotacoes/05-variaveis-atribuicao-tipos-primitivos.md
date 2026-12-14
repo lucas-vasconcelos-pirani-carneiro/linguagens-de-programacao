@@ -1,4 +1,4 @@
-# Variáveis, Atribuição e Tipos Primitivos
+# Variáveis e Tipos Primitivos
 
 ## Variáveis
 - Uma **variável** é um nome para uma `posição de memória` que **armazena** um valor.
